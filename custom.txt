@@ -190,6 +190,7 @@
 +.4channel.org
 +.archive.org
 +.coursera.com
++.gtafits.com
 +.habr.com
 +.jzhao.xyz
 +.lennysnewsletter.com
