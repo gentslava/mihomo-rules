@@ -171,6 +171,7 @@
 # --- Устройства, стандарты и активация ---
 # IoT, сетевое оборудование, регистрация IMEI и автомобильная диагностика.
 +.csa-iot.org
++.home-assistant.io
 +.jetkvm.com
 +.juniper.net
 +.kz-imei.kz
