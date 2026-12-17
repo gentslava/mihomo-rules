@@ -107,6 +107,7 @@
 
 # --- Изображения, музыка и видео ---
 # Генерация и получение медиаресурсов, включая автомобильные изображения IMAGIN.
++.bbystatic.com
 +.imaginstudio.com
 +.midjourney.com
 +.nanobanana.io
