@@ -91,6 +91,7 @@
 +.onorca.dev
 +.open-design.ai
 +.openpencil.dev
++.orca.dev
 +.paseo.sh
 +.pen.dev
 +.pencil.dev
