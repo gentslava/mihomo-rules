@@ -29,3 +29,6 @@
 +.storage.googleapis.com
 +.www.googleapis.com
 +.xgapromomanager-pa.googleapis.com
+
+# BitTorrent trackers verified directly (override +.eu.org in antifilter).
++.tracker.torrent.eu.org
