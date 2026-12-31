@@ -180,6 +180,7 @@
 +.jetkvm.com
 +.juniper.net
 +.kz-imei.kz
++.tveur.kiev.ua
 +.xpro5.org
 
 # --- CAPTCHA и антибот-инструменты ---
